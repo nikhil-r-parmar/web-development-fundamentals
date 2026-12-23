@@ -174,15 +174,15 @@ print("Sum =", a + b)</code></pre>
         <h2>Student Registration</h2>
         <form action="#" method="post">
             <label for="name">
-                Name: <input type="text" name="name" id="name" min="3" max="30" required>
+                Name: <input type="text" name="name" id="name" minlength="3" maxlength="30" required>
             </label><br><br>
 
             <label for="email">
-                Email: <input type="email" name="email" id="email" autocomplete="@gmail.com" required>
+                Email: <input type="email" name="email" id="email" autocomplete="email" required>
             </label><br><br>
 
             <label for="pass">
-                Password: <input type="password" name="pass" min="8" max="20" id="pass" required>
+                Password: <input type="password" name="pass" minlength="8" maxlength="20" id="pass" required>
             </label><br><br>
 
             <fieldset>
@@ -222,7 +222,7 @@ print("Sum =", a + b)</code></pre>
             </label><br><br>
 
             <label for="status">
-                Registration Status: <input type="text" name="status" id="status" readonly>
+                Registration Status: <input type="text" name="status" id="status" value="Pending" readonly>
             </label><br><br>
 
             <label for="stuid">
