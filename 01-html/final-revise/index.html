@@ -185,13 +185,31 @@ print("Sum =", a + b)</code></pre>
     <form action="#" method="get">
         <label for="name">
             Name: <input type="text" name="name" id="name" required>
-        </label>
+        </label><br><br>
         <label for="email">
             Email: <input type="email" name="email" id="email" required>
-        </label>
+        </label><br><br>
         <label for="pass">
             Password: <input type="password" name="pass" id="pass" required>
-        </label>
+        </label><br><br>
+        <label for="gender" id="gender">
+            Gender: 
+            Male <input type="radio" value="male" name="gender">
+            Female <input type="radio" value="female" name="gender">
+            Other <input type="radio" value="other" name="gender">
+        </label><br><br>
+        <label for="interests" id="interests">
+            Interests:
+            Coding <input type="checkbox" value="coding" name="interests">
+            Gaming <input type="checkbox" value="gaming" name="interests">
+            Sports <input type="checkbox" value="sports" name="interests">
+        </label><br><br>
+        <label for="age">
+            Age: <input type="number" id="age" name="age">
+        </label><br><br>
+        <label for="dob">
+            Date of Birth: <input type="date" name="dob" id="dob">
+        </label><br><br>
         <button type="submit">Register</button>
     </form>
 
