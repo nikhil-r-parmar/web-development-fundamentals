@@ -174,15 +174,15 @@ print("Sum =", a + b)</code></pre>
         <h2>Student Registration</h2>
         <form action="#" method="post">
             <label for="name">
-                Name: <input type="text" name="name" id="name" required>
+                Name: <input type="text" name="name" id="name" min="3" max="30" required>
             </label><br><br>
 
             <label for="email">
-                Email: <input type="email" name="email" id="email" required>
+                Email: <input type="email" name="email" id="email" autocomplete="@gmail.com" required>
             </label><br><br>
 
             <label for="pass">
-                Password: <input type="password" name="pass" id="pass" required>
+                Password: <input type="password" name="pass" min="8" max="20" id="pass" required>
             </label><br><br>
 
             <fieldset>
@@ -206,13 +206,29 @@ print("Sum =", a + b)</code></pre>
             </fieldset><br><br>
 
             <label for="age">
-                Age: <input type="number" id="age" name="age">
+                Age: <input type="number" id="age" name="age" min="18" max="60">
             </label><br><br>
 
             <label for="dob">
-                Date of Birth: <input type="date" name="dob" id="dob">
+                Date of Birth: <input type="date" name="dob" id="dob" required>
             </label><br><br>
 
+            <label for="phone">
+                Phone Number: <input type="tel" name="phone" id="phone" placeholder="Enter your phone number here..." required>
+            </label><br><br>
+
+            <label for="website">
+                Website: <input type="url" name="website" id="website" placeholder="optional">
+            </label><br><br>
+
+            <label for="status">
+                Registration Status: <input type="text" name="status" id="status" readonly>
+            </label><br><br>
+
+            <label for="stuid">
+                Student ID: <input type="text" name="stuid" id="stuid" value="25BCA24069" disabled>
+            </label><br><br>
+            
             <button type="submit">Register</button>
         </form>
     </main>
