@@ -14,7 +14,7 @@ body {
     background-color: #bab6b6;
     border-radius: 8px;
     padding: 30px;
-    width: 600px;
+    width: 300px;
 }
 
 h2 {
@@ -26,4 +26,9 @@ h2 {
 form {
     display: flex;
     flex-direction: column;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 10px;
 }
