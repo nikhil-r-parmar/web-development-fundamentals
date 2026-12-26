@@ -1,0 +1,90 @@
+### INDEX
+
+| Sr. No. | Practical / Definition | Date | Page No. | Sign |
+| :---: | :--- | :---: | :---: | :---: |
+| 1 | Implement all Linux basic commands (`mkdir`, `rmdir`, `rm`, `cp`, `mv`, `ls`, `cal`, `date`, `cat`, `cd`, `find`, `head`, `tail`, `ps`, `touch`, `sh`, `who`, `chmod`, `pwd`, `echo`) | | | |
+
+---
+
+### Practical 1
+
+**Definition:** 1. Implement all Linux basic commands.
+
+1. **`mkdir`** — Creates a new directory if it does not already exist.  
+   - Syntax: `mkdir <directory_name>`  
+   - Example: `mkdir my_folder`
+
+2. **`rmdir`** — Used to delete a directory if it is empty.  
+   - Syntax: `rmdir <directory_name>`  
+   - Example: `rmdir empty_folder`
+
+3. **`rm`** — Used to remove files or directories.  
+   - Syntax: `rm <file_name>`  
+   - Example: `rm -r <directory_name>`
+
+4. **`cp`** — Copies files and directories from the source path to the destination path (can also copy with a new name).  
+   - Syntax: `cp <source> <destination>`  
+   - Example: `cp -r <source_directory> <destination_directory>`
+
+5. **`mv`** — Used to move (or rename) files or directories; deletes the copy from the source path.  
+   - Syntax: `mv <source> <destination>`  
+   - Example: `mv <old_name> <new_name>`
+
+6. **`ls`** — Lists files or folders (`-l`: long listing format, `-a`: hidden files starting with a dot, `-h`: human-readable sizes).  
+   - Syntax: `ls [options] <directory>`  
+   - Example: `ls -l`
+
+7. **`cal`** — Displays the current month’s calendar.  
+   - Syntax: `cal`  
+   - Example: `cal`
+
+8. **`date`** — Shows the current date and time.  
+   - Syntax: `date`  
+   - Example: `date`
+
+9. **`cat`** — Concatenates files and displays output on standard output.  
+   - Syntax: `cat <file_name>`  
+   - Example: `cat file1.txt`
+
+10. **`cd`** — Used to change the directory.  
+    - Syntax: `cd <directory_path>`  
+    - Example: `cd /home/user/` and `cd ..`
+
+11. **`find`** — Searches for files and directories in a specified location based on criteria.  
+    - Syntax: `find <path> <search_criteria>`  
+    - Example: `find /home/user/ -name "*.txt"`
+
+12. **`head`** — Prints the first N lines of a file (default N = 10).  
+    - Syntax: `head <file_name>`  
+    - Example: `head myfile.txt`
+
+13. **`tail`** — Prints the last lines of a file (notes write `last N-1 lines`, default 10; notes have typo `trail <file_name>`, use `tail <file_name>`).  
+    - Syntax: `tail <file_name>`  
+    - Example: `tail myfile.txt`
+
+14. **`ps`** — Lists the currently running processes.  
+    - Syntax: `ps [options]`  
+    - Example: `ps aux`
+
+15. **`touch`** — Creates or updates a file.  
+    - Syntax: `touch <file_name>`  
+    - Example: `touch newfile.txt`
+
+16. **`sh`** — Executes shell scripts or starts a new shell session.  
+    - Syntax: `sh <script_name>`  
+    - Example: `sh myscript.sh`
+
+17. **`who`** — Displays a list of users currently logged into the system.  
+    - Syntax: `who`  
+    - Example: `who`
+
+18. **`chmod`** — Modifies file or directory permissions.  
+    - Syntax: `chmod <permissions> <file_name>`  
+    - Example: `chmod +x script.sh`
+
+19. **`pwd`** — Shows the present working directory.  
+    - Syntax: `pwd`
+
+20. **`echo`** — Helps move/print data (usually text or environment variables) to the terminal/file.  
+    - Syntax: `echo <text_or_variable>`  
+    - Example: `echo "Hello, world!"` and `echo $HOME`
