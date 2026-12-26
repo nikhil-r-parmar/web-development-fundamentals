@@ -1,7 +1,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: darkgray;
+    background-color: rgb(108, 108, 108);
     margin: 0;
     padding: 0;
     height: 100vh;
@@ -15,4 +15,10 @@ body {
     border-radius: 8px;
     padding: 30px;
     width: 300px;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+    margin-bottom: 20px;
 }
