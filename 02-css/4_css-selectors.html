@@ -29,6 +29,17 @@
         }
 
         /* Attribute selector */
+        input[type="text"] {
+            border: 1px solid dashed blue;
+        }
+
+        /* descendant selector */
+        article p {
+            font-style: italic;
+            background-color: yellow;
+        }
+
+        /* child selector */
 
 
     </style>
@@ -38,11 +49,19 @@
 
     <p class="paragraph">This is paragraphs</p>
 
+    <article>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste architecto quis itaque nam voluptas, repudiandae eligendi veritatis voluptates ipsam quisquam ut doloremque. Natus cumque vero, ipsam porro asperiores fugiat non!
+        </p>
+    </article>
+
     <div>
         <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, id maiores a vitae pariatur mollitia cumque voluptatem! Voluptas pariatur, repellendus asperiores, earum minima in modi debitis esse magni reprehenderit et?
         </p>
     </div>
+
+    <input type="text" name="" id="" placeholder="Enter name">
 
     <ul>
         <ul>
