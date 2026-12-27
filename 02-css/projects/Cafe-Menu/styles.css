@@ -71,3 +71,11 @@ footer {
 address {
     font-style: normal;
 }
+
+a {
+    color: black;
+}
+
+a:visited {
+    color: gray;
+}
