@@ -40,6 +40,30 @@
         }
 
         /* child selector */
+        div > p {
+            background-color: pink;
+        }
+
+        /* adjacent sibiling selector */
+        h1 + p {
+            font-weight: bold;
+        }
+
+        /*general sibiling selector */ 
+        h2 ~ p {
+            color: red;
+        }
+
+        /* pseudo class selector */
+        h1:hover {
+            background-color: aqua;
+        }
+
+        /* grouping selector */
+        p::first-letter {
+            font-weight: bold;
+            font-size: 30px;
+        }
 
 
     </style>
