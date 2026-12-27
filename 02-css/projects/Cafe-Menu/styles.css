@@ -81,9 +81,9 @@ a:hover {
 }
 
 a:visited {
-    color: gray;
+    color: black;
 }
 
 a:active {
-    color: white;
+    color: brown;
 }
