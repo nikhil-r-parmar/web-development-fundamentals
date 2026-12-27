@@ -76,6 +76,14 @@ a {
     color: black;
 }
 
+a:hover {
+    color: brown;
+}
+
 a:visited {
     color: gray;
+}
+
+a:active {
+    color: white;
 }
