@@ -11,3 +11,7 @@ body {
     text-align: center;
     font-size: 16px;
 }
+
+.portfolio-image {
+    max-width: 100%;
+}
