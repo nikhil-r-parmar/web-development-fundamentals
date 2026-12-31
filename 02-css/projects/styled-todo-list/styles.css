@@ -9,3 +9,7 @@
 .sub-item-link:hover {
     color: purple;
 }
+
+.sub-item-link:active {
+    color: skyblue;
+}
