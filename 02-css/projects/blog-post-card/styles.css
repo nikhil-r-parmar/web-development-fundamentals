@@ -5,3 +5,7 @@
     width: auto;
     text-align: center;
 }
+
+.post-content {
+    padding: 10px;
+}
