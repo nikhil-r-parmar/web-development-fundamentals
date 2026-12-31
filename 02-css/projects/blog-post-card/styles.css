@@ -13,6 +13,7 @@
 .read-more {
     margin: auto;
     background-color: white;
+    display:flex;
 }
 
 .read-more:hover {
