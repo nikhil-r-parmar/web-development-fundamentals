@@ -26,3 +26,8 @@
   width: 100%;
   border-bottom: 2px solid black;
 }
+
+.post-title {
+    color: #222222; 
+    margin: 10px 0;
+}
