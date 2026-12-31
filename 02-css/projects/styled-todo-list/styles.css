@@ -17,3 +17,7 @@
 .sub-item-link:focus {
     outline: auto;
 }
+
+.sub-item-link:visited {
+    color: black;
+}
