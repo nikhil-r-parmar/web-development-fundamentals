@@ -1,5 +1,6 @@
 
 .blog-post-card {
+    overflow: hidden;
     border-radius: 10px;
     background-color: white;
     width: auto;
@@ -16,6 +17,7 @@
     padding: 10px;
     display:inline-block;
     border-radius: 5px;
+    text-decoration: none;
 }
 
 .read-more:hover {
