@@ -11,9 +11,9 @@
 }
 
 .read-more {
-    margin: auto;
     background-color: white;
-    display:flex;
+    margin: 10px;
+    display:inline-block;
 }
 
 .read-more:hover {
