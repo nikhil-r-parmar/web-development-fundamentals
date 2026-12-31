@@ -1,4 +1,5 @@
 body {
+  font-family: system-ui, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -48,4 +49,5 @@ body {
 .post-excerpt {
   color: #555555;
   margin: 10px 0;
+  line-height: 1.5;
 }
