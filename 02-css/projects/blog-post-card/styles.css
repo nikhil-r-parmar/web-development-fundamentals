@@ -10,6 +10,10 @@
     padding: 10px;
 }
 
+.read-more {
+    background-color: white;
+}
+
 .read-more:hover {
-    /* background-color: blue; */
+    background-color: blue;
 }
