@@ -21,12 +21,13 @@ body {
 }
 
 .read-more {
-  background-color: white;
+  background-color: #111827;
   margin: 10px;
   padding: 10px;
   display: inline-block;
   border-radius: 5px;
   text-decoration: none;
+  color: white;
 }
 
 .read-more:hover {
