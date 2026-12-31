@@ -19,5 +19,10 @@
 }
 
 .read-more:hover {
-    background-color: blue;
+    background-color: yellow;
+}
+
+.post-img {
+  width: 100%;
+  border-bottom: 2px solid black;
 }
