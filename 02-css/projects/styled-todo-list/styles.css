@@ -13,3 +13,7 @@
 .sub-item-link:active {
     color: skyblue;
 }
+
+.sub-item-link:focus {
+    outline: auto;
+}
