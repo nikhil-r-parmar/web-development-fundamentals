@@ -11,7 +11,9 @@ body {
   border-radius: 10px;
   background-color: white;
   width: auto;
+  max-width: 350px;
   text-align: center;
+  box-shadow: #555555;
 }
 
 .post-content {
