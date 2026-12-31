@@ -9,3 +9,7 @@
 .post-content {
     padding: 10px;
 }
+
+.read-more:hover {
+    /* background-color: blue; */
+}
