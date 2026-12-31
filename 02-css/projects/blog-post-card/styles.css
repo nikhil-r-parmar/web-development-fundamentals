@@ -28,10 +28,11 @@ body {
   border-radius: 5px;
   text-decoration: none;
   color: white;
+  transition: background-color 0.25s ease;
 }
 
 .read-more:hover {
-  background-color: yellow;
+  background-color: #2563eb;
 }
 
 .post-img {
